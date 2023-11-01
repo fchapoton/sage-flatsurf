@@ -182,7 +182,6 @@ from flatsurf.geometry.categories.translation_surfaces import TranslationSurface
 from flatsurf.geometry.categories.polygons import Polygons
 from flatsurf.geometry.categories.euclidean_polygons import EuclideanPolygons
 from flatsurf.geometry.categories.hyperbolic_polygons import HyperbolicPolygons
-from flatsurf.geometry.categories.euclidean_polygons import EuclideanPolygons
 from flatsurf.geometry.categories.euclidean_polygons_with_angles import (
     EuclideanPolygonsWithAngles,
 )

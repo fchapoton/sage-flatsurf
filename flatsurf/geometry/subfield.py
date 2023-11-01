@@ -68,7 +68,7 @@ def number_field_elements_from_algebraics(elts, name="a"):
 
     field, elts, phi = number_field_elements_from_algebraics(elts, minimal=True)
 
-    polys = [x.polynomial() for x in elts]
+    [x.polynomial() for x in elts]
     K = NumberField(field.polynomial(), name, embedding=AA(phi(field.gen())))
     gen = K.gen()
 
@@ -217,7 +217,7 @@ def subfield_from_elements(self, alpha, name=None, polred=True, threshold=None):
             fwd, back, q = do_polred(p)
     else:
         q = p
-        fwd = back = self.polynomial_ring().gen()
+        fwd = self.polynomial_ring().gen()
 
     new_gen = fwd(gen)
     assert new_gen.minpoly() == q
